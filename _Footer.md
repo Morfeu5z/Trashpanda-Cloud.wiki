@@ -1,1 +1,1 @@
-<center><h4>- Nysa 2018 -</h4></center>
+# - Nysa 2018 -
