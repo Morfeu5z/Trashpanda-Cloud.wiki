@@ -7,6 +7,7 @@
   
 </div>
 <div align="justify">
+
 ### Few words about
 Trashpanda was created as school project in 2018, by students of the 3rd year of Computer Science.
 
