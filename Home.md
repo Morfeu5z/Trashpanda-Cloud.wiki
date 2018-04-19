@@ -1,6 +1,6 @@
-<div align="center">
+div align="center">
 
-## Welcome to Trashpanda Cloud!
+## Welcome to
 ![Logo](https://raw.githubusercontent.com/Morfeu5z/Trashpanda-Cloud/version/static/pic/trashpanda.PNG)
 
 [-> Link to docker repo with server |](https://hub.docker.com/r/risernx/trashpanda)
