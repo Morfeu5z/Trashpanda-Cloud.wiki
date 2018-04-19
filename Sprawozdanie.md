@@ -1,5 +1,3 @@
-<span style="opacity: 0">Sprawozdanie</span>
-
 >Projekt chmury internetowej
 <div align="center">
 
