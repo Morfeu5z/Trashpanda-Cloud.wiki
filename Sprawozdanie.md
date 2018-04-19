@@ -26,17 +26,17 @@ System daje możliwość update’u pliku dzięki czemu starsza wersja zostanie 
 >>* Blokada i analiza plików zgłoszonych
 >
 >__Użytkownik:__
->>Logowanie przez Google,
->>Zmiana nazwy użytkownika (nickname),
->>Zgłaszanie niebezpiecznych plików,
->>Dodawanie plików,
->>Przeniesienie do kosza,
->>Usuwanie plików z kosza,
->>Wyszukiwanie plików na własnej przestrzeni dyskowej,
->>Wyszukiwanie plików globalnie,
->>Pobieranie plików,
->>Update pliku z przechowywaniem starszej wersji,
->>Przywrócenie starszych wersji plików.
+>>* Logowanie przez Google,
+>>* Zmiana nazwy użytkownika (nickname),
+>>* Zgłaszanie niebezpiecznych plików,
+>>* Dodawanie plików,
+>>* Przeniesienie do kosza,
+>>* Usuwanie plików z kosza,
+>>* Wyszukiwanie plików na własnej przestrzeni dyskowej,
+>>* Wyszukiwanie plików globalnie,
+>>* Pobieranie plików,
+>>* Update pliku z przechowywaniem starszej wersji,
+>>* Przywrócenie starszych wersji plików.
 
 ### 3.	Role i obowiązki:
 #### Lider: 	
@@ -85,6 +85,7 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
     * JavaScript
     * Flask
 <br>
+
 * Back-end:
   * Python
   * Flask
