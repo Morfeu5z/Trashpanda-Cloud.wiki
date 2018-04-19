@@ -117,9 +117,12 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
 >> ![server in server room](https://raw.githubusercontent.com/Morfeu5z/Trashpanda-Cloud/version/static/pic/llapadiy-server-in-server-room.jpg)
 >> To ten maluszek po prawej na dole.
 >
-> **6. Przygotowanie drugiej wersji design'u.**
->> Uznaliśmy, że pójdziemy w styl minimalistyczny wzorując się na Google. Przygotowaliśmy więc wersję drugą design'u strony i umieściliśmy na github'ie. Po restarcie kontenera na dockerze pobrała się nowa wersja z github'a.
+> **6. Przygotowanie drugiej wersji design'u oraz przeniesienie trello na github projects.**
+>> Uznaliśmy, że pójdziemy w styl minimalistyczny wzorując się na Google. Przygotowaliśmy więc wersję drugą design'u strony i umieściliśmy na github'ie. Po restarcie kontenera na dockerze pobrała się nowa wersja z github'a. Trello niestety nie dawało możliwości na publiczne przedstawienie zadań więc przenieśliśmy wszystko na github projects co było bardzo dobrą decyzją.
 >
-> **7. Logowanie przez konto Google.**
->> Zrealizowaliśmy logowanie za pomocą konta Google. Najpierw zarejestrowaliśmy naszą usługę na Google api console podając link do strony. Bez tego nie działało by logowanie.
->> 
+> **7. Logowanie przez konto Google i częściowe dopracowanie wyglądu.**
+>> Zrealizowaliśmy logowanie za pomocą konta Google. Najpierw zarejestrowaliśmy naszą usługę na Google api console podając link do strony. Bez tego nie działało by logowanie. Usunęliśmy również bugi związane z css'em oraz przy pomocy inkscape stworzyliśmi pierwsze wersje logo. Ta poniżej to aktualna.
+>>
+>>![drugie logo](https://raw.githubusercontent.com/Morfeu5z/Trashpanda-Cloud/version/static/pic/trashpanda.PNG)
+>
+>**8. In progress...**
