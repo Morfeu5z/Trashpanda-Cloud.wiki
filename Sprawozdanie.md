@@ -1,23 +1,30 @@
 <span style="opacity: 0">Sprawozdanie</span>
+
+>Projekt chmury internetowej
 <div align="center">
 
-## Trashpanda Cloud
+![Logo](https://raw.githubusercontent.com/Morfeu5z/Trashpanda-Cloud/version/static/pic/trashpanda.PNG)
+
 </div>
 
 <div align="justify">
 
-linia1
-linia2
-linia3
+### Wstęp
+Celem projektu jest postawienie własnego serwera na sprzęcie Mac Pro 1.1 i utworzenia na nim chmury z danymi wielu użytkowników. Podstawą chmury będzie system operacyjny Fedora 27 w wersji Server na której stoi Docker z przygotowanymi narzędziami. 
 
-<p style="text-indent: 20px">Celem projektu jest postawienie własnego serwera na sprzęcie Mac Pro 1.1 i utworzenia na nim chmury z danymi wielu użytkowników. Podstawą chmury będzie system operacyjny Fedora 27 w wersji Server. Każdy zarejestrowany będzie dysponował 5GB pamięci. Wszystkie pliki domyślnie będą ustawione jako publiczne, jednak użytkownik dostanie możliwość zastrzeżenia wybranych plików jako prywatne. System logowania będzie odbywał się poprzez Google.
-Podczas dodawania nowego pliku, program przeprowadzi porównywania z istniejącymi już plikami poprzez wykorzystanie hash sumy, a gdy wykryje identyczny plik, zamiast dodawania kolejnego, powiąże dodającego użytkownika z istniejącym już plikiem. Gdy użytkownik zechce usunąć plik, wówczas we wpisie wiążącym zostanie wprowadzona modyfikacja, przez co plik będzie widoczny w „Koszu”. Po opróżnieniu kosza plik zostanie usunięty całkowicie, bądź jeśli korzystają z niego inni użytkownicy, odłączony od konta tego kto usuwał. System daje możliwość update’u pliku dzięki czemu starsza wersja zostanie zachowana jako old, a nowa będzie aktualną. Pozwoli to na przywracanie poprzednich wersji plików. Serwer będzie również sprawdzał i usuwał pliki stare, nieużywane i niepołączone z żadnym użytkownikiem. 
-W projekcie wykorzystamy wiele różnych technologii web takich jak Angular, Django, Bootsrap oraz technologie serwerowe takie jak Fedora Server jako system operacyjny dla serwera czy Apache do interpretacji skryptów.
+Rejestracja odbędzie się na zasadzie zalogowania na konto google i sprawdzenia czy użytkownik już istnieje. Jeśli nie to wyskoczy zapytanie czy chce założyć swój TrashBox. Jeśli tak to dostanie do dyspozycji 5GB pamięci. Domyślnie użytkownicy będą logowali się tylko z pomocą konta Google.
 
-2.	Funkcjonalności:
-	Administrator:
-	Blokowanie użytkowników,
-	Wyświetlanie logów,
+Wszystkie pliki domyślnie będą ustawione jako publiczne, jednak użytkownik dostanie możliwość zastrzeżenia wybranych plików jako prywatne. Podczas dodawania nowego pliku, program przeprowadzi porównywania z istniejącymi już plikami poprzez wykorzystanie hash sumy, a gdy wykryje identyczny plik, zamiast dodawania kolejnego, powiąże dodającego użytkownika z istniejącym już plikiem. 
+
+Gdy użytkownik zechce usunąć plik, wówczas we wpisie wiążącym zostanie wprowadzona modyfikacja, przez co plik będzie widoczny w „Koszu”. Po opróżnieniu kosza plik zostanie usunięty całkowicie, bądź jeśli korzystają z niego inni użytkownicy, odłączony od konta tego kto usuwał. 
+
+System daje możliwość update’u pliku dzięki czemu starsza wersja zostanie zachowana jako old, a nowa będzie aktualną. Pozwoli to na przywracanie poprzednich wersji plików. Serwer będzie również sprawdzał i usuwał pliki stare, nieużywane i niepołączone z żadnym użytkownikiem. 
+
+>### Funkcjonalności:
+
+* Administrator:
+Blokowanie użytkowników,
+Wyświetlanie logów,
 	Zarządzanie zgłoszeniami,
 	Blokada i analiza plików zgłoszonych.
 	Użytkownik:
