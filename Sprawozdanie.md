@@ -173,6 +173,15 @@ Duża część kodu przez nas napisana nie jest podrobiona, ani kopiowania. Poza
 
 Pomysł pracy nad własną chmurą powstał już dużo wcześniej, zanim dowiedzieliśmy się o przedmiocie na zaliczeni noszącym nazwę `Projekt`. Zobaczywszy okazję postanowiliśmy wprowadzić pomysł w życie, dlatego też choć jest to zakończenie prac oficjalnych, nie mamy zamiaru poprzestawać. Dokończymy Trashpandę z nadzieją, że rozwinie się ona dużo dalej przestając być jedynie chmurą internetową na dane, a stanie serwisem o wielu funkcjonalnościach. Jeszcze nam długo posłuży, jak nie na mac'u to na innym sprzęcie.
 
+### :bookmark_tabs: Oceny:
+Do oceniania podszedłem humorystycznie, jednak same oceny wystawiłem odpowiednio do zrobionej pracy jak i zaangażowania.
+* **Serhii Riznychuk:** jest to człowiek, który ma niesamowitą wiedzę i z nas wszystkich chyba zrobił najwięcej dlatego jak psiakowi buda należy mu się pingwin :penguin:, a z ocen to  **5** 
+* **Mikołaj Rychel:** poprosił o uśmiechnięte słoneczko więc oto i ono :sun_with_face:. Zrobił jednak kawał dobrej roboty pisząc menadżera plików dla systemu, pomógł mi również połączyć back-end z front-end'em, więc osobiście bym mu wystawił **5**
+* **Aleksander Sinkowski:** jako iż robiłem za lidera, głównego front-end'owca, grzebałem w back-end'zie, bawiłem się z js'em i pisałem 2 sprawozdania to mam like a boss :sunglasses: piąteczkę: **5**
+* **Aleksandra Pawlaczyk:** częściej jej nie było niż była, jednak sporo pomogła przy projektowaniu front-end'u, ogarnęła moduł e-mail oraz przetłumaczyła projekt na język angielski, więc myślę, że choć chciała niebieską żaglówkę, a mam tylko taką :boat:, to  też zasłużyła na: **5**
+* **Marcin Ochociński:** Głównie robił za maskotkę i poprawiał morale. Jednak trzeba przyznać, że niemało pomógł w tworzeniu logów oraz wyjątków, a także pracował przy plikach konfiguracyjnych. Z czystym sumieniem dostaje bakłażana :eggplant: i powiedzmy, że: **4**
+
+
 ### :notebook: Elementy projektu:
 #### :bookmark: Legenda
 >:white_check_mark: Elementy wykonane i wdrożone
