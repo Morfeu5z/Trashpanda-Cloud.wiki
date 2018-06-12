@@ -142,6 +142,7 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
 >> Po zabawie z ajax'em otworzyliśmy oczy na nowy świat. Teraz tak na prawdę strona ma dwa szablony główne czyli dwa adresy URL, po których się porusza. Zawartość już wygenerowanych stron zmienia się przy pomocy ajax'a. Działa to na zasadzie odwołania się do ścieżki routing'owej z przekazaniem lub bez przekazania parametrów typu post, a następnie flask renderuje podstronę. Ta jest zwracana w formie tekstu do funkcji z ajax'em, a następnie wklejana do przygotowanego w szablonie głównym miejsca. Przeładowanie jest obudowane animacją, a sama podmiana zawartości kasuje poprzednią dzięki czemu po raz kolejny oszczędzamy na pamięci (tym razem po stronie klienta). 
 >>
 >**13. Tłumaczenie strony**
+>
 > :x: Gotowe ale niewdrożone
 >> Chcieliśmy uczynić naszą stronę wielojęzyczną, a konkretnie dodać możliwość zmiany na język angielski. Tłumaczenie zostało skończone, niestety zabrakło czasu na implementację do projektu. Nie znaczy to, iż nie zostanie dodane. Projekt choć oddajemy w wersji aktualnie nie do końca dopracowanej, będzie wciąż rozwijany.
 >> 
@@ -149,6 +150,7 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
 >> W zakładce kontaktów widnieje pole do którego można wpisać wiadomość. Pod nim, jeśli nie jesteśmy zalogowani trzeba się podpisać i następnie można wysłać. Jeśli jesteśmy zalogowani, podpis zostanie dodany automatycznie jako imię i nazwisko z konta Google.
 >> 
 >**15. Kolejkowanie procesów**
+>
 > :x: Gotowe ale niewdrożone
 >> Stworzyliśmy system wieloagentowy mający negocjować zasoby serwera do odpowiednich działań. Przykładowo przenoszenie większych plików trwa długo i blokuje serwer, przez co dostęp do chmury jest trudny lub niemożliwy. System kolejkowania ma sobie ustalić na podstawie aktualnie zużytych zasobów, jakie procesy mają pierwszeństwo, a jakie powinny być odłożone na moment najmniejszego obciążenia. Podobnie ja w przypadku tłumaczenia, dostanie to wdrożone z czasem. Więcej informacji u Serhiego.
 >> 
@@ -159,7 +161,8 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
 >> By całość działała trzeba przeprowadzić kilka niezbędnych konfiguracji takich jak wskazanie jaki folder ma być widziany w kontenerze docker'a czy gdzie mają trafiać logi. By uprościć ten proces, napisaliśmy skrypt wykonujący niezbędne konfiguracje w pełni automatycznie lub z wprowadzeniem ustawień ręcznie. Druga opcja przydatna jest w momencie gdy chcemy odbiec od domyślnych ścieżek, a nie chcemy wszystkiego po kolei ręcznie konfigurować.
 >> 
 >**18. Narzędzia administratora**
-> :x: Gotowe ale niewdrożone
+> 
+>:x: Gotowe ale niewdrożone
 >> Na początku myśleliśmy by stworzyć stronę zarządzania dla admina ale ostatecznie zdecydowaliśmy się na wykorzystanie wyszukiwarki jako swego rodzaju wiersza poleceń. Po wprowadzeniu odpowiedniego ciągu zapytań, nad wyszukiwarką pojawiła by się konsola/terminal wypisujący odpowiedzi, a pasek wyszukiwania posłużyłby do wpisywania komend. Niestety choć back-end'owa strona jest gotowa to nie zdążyliśmy połączyć jej z front-end'em.
 ___
 ## 6. Podsumowanie
@@ -173,66 +176,118 @@ Pomysł pracy nad własną chmurą powstał już dużo wcześniej, zanim dowiedz
 ### :notebook: Elementy projektu:
 #### :bookmark: Legenda
 >:white_check_mark: Elementy wykonane i wdrożone
+
 :white_square_button: Elementy wykonane ale niewdrożone
+
 :black_square_button: Elementy na które zabrakło czasu
 
 ####  :open_book: Funkcje i założenia:
 :white_check_mark: Własny sprzęt serwerowy
+
 :white_check_mark: Publiczna domena
+
 :white_check_mark: Serwer na systemie Fedora Server
+
 :white_check_mark: Uruchomiony Docker
+
 :white_check_mark: Zbudowany kontener dla docker'a
+
 :white_check_mark: Przechowywanie danych na serwerze nie w kontenerze dockera
+
 :white_check_mark: Aktualizacja projektu na serwerze za pomocą git'a
+
 :white_check_mark: Konsola admina po stronie terminalu na serwerze
+
 :white_check_mark: Baza danych na MySQL
+
 :white_check_mark: GUI przeładowywane ajax'em
+
 :white_check_mark: Testowy użytkownik `Faker`
+
 :white_check_mark: Generator danych testowych
+
 :white_check_mark: Logo Trashpanda własnego projektu
+
 :white_check_mark: Logowanie za pomocą Google
+
 :white_check_mark: Rejestracja nowego użytkownika
+
 :white_check_mark: Tworzenie katalogów w TrashBox'ie
+
 :white_check_mark: Upload plików do katalogu z plikami tymczasowymi `DUMP`
+
 :white_check_mark: Sprawdzanie hashsum'y pliku tymczasowego
+
 :white_check_mark: Przeniesienie pliku tymczasowego do katalogu użytkownika i rejestracja jego danych do bazy jeśli hashsum'a się nie powtórzy
+
 :white_check_mark: Usunięcie pliku tymczasowego i dodanie linkowania do istniejącego jeśli hashsum'a się powtórzyła
+
 :white_check_mark: Tajny folder z laseczkami w ascii
+
 :white_check_mark: Skrypt instalacji systemu
+
 :white_check_mark: Routing dla ajax'a
+
 :white_check_mark: Menadżer plików używany przez serwer
+
 :white_check_mark: Użycie dekoratorów
+
 :white_check_mark: Skrypt proszący o dane do połączenia z bazą przy uruchomieniu Trashpandy
+
 :white_check_mark: Tworzenie ścieżek do katalogów
+
 :white_check_mark: Tworzenie ścieżek do plików
+
 :white_check_mark: Pobieranie plików
+
 :white_check_mark: Strona 404
+
 :white_check_mark: Strony informacyjne
+
 :white_check_mark: Wysyłanie e-mail'a ze strony z kontaktami
+
 :white_check_mark: Projekt aktualizowany na github'ie
 
 ####  :open_book: To co czeka na wdrożenie:
 :white_square_button: System rozproszonego kolejkowania
+
 :white_square_button: Zmiana języka na stronie
+
 :white_square_button: Spis numerów błędów dla log'ów
+
 :white_square_button: Konsola administratora wywoływana na stronie po wpisaniu do wyszukiwarki odpowiedniej frazy
 
 ####  :open_book: To na co zabrakło czasu:
 :black_square_button: Usuwanie pliku
+
 :black_square_button: Wyszukiwarka plików
+
 :black_square_button: Usunięcie TrashBox'a
+
 :black_square_button: Obserwowanie innych użytkowników
+
 :black_square_button: Wyszukiwanie innych użytkowników
+
 :black_square_button: Przeglądanie zawartości innych TrashBox'ów
+
 :black_square_button: Dodanie uprawnień do plików i katalogów
+
 :black_square_button: Tworzenie kopii zapasowej plików
+
 :black_square_button: Tworzenie kopii zapasowej bazy danych
+
 :black_square_button: System komunikatów na stronie
+
 :black_square_button: Tworzenie plików Torrent
+
 :black_square_button: Dodanie opisu pliku i katalogu
+
 :black_square_button: Dodanie tagów do pliku i katalogu
+
 :black_square_button: Ograniczenie miejsca na dane użytkownika
+
 :black_square_button: System kontroli wersji pliku
+
 :black_square_button: Przenoszenie plików do kosza przed usunięciem
 
 ##  :mag_right: Explore, czyli linkacze odsyłacze:
