@@ -125,13 +125,13 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
 >>![drugie logo](https://raw.githubusercontent.com/Morfeu5z/Trashpanda-Cloud/version/static/pic/trashpanda.PNG)
 >
 >**8. Restrukturyzacja projektu**
->> Po napisaniu wielu linii kodu zapanował chaos. Biedni programiści nie mogli się połapać co jest gdzie. Pliki walały się co całym projekcie, a app.py miał tysiące linii kodu. Na ratunek przybyły nam `blueprint'y` i strategia standardy flaskowego. 
->> 
+>> Po napisaniu wielu linii kodu zapanował chaos. Biedni programiści nie mogli się połapać co jest gdzie. Pliki walały się co całym projekcie, a app.py miał tysiące linii kodu. Na ratunek przybyły nam `blueprint'y` i strategia standardy flaskowego.
+>>
 >> Cały nasz projekt jest podzielony na odpowiednie katalogi, w których znajdują się odpowiednie skrypty, dane, szablony, grafiki itp. Plik `app.py` jest plikiem startowym, odpowiedzialnym za całą aplikację. Zawiera on w sobie importowanie bibliotek oraz blueprintów zawierających kod w innych plikach. Mówiąc w prost `blueprint` jest to osobny plik, który dołącza się do głównego, posiada zawartość taką jaka by wystąpiła w `app.py` wraz ze wskazaniem, iż jest to `blueprint`. W szablonach widnieją katalogi extend oraz include, zaś w nich są pliki html z szablonami podciągającymi później dzięki ajax'owi.
  >>
 >**9. Jeden plik dla wielu użytkowników**
 >> Głównym naszym założeniem było pozbycie się powtarzających plików w ramach zaoszczędzenia pamięci. By tego dokonać niskimi nakładami serwera stworzyliśmy algorytm porównujący hashsumę. Pliki jedynie o takiej samej zawartości są w stanie wygenerować identyczną. Sposób niezbyt skomplikowany, a za razem bardzo skuteczny. Pliki są trzymane na serwerze i jest to ważna informacja, ponieważ chmura działa na Dockerze, czyli maszynie wirtualnej. W razie problemów z kontenerem na Dockerze, pliki nie zostaną zniszczone. Więcej szczegółów można znaleźć w sprawku u Mikołaja oraz Serhiego.
->> 
+>>
 >**10. Tworzenie zapytań do bazy danych**
 >> Normalnie użylibyśmy modeli jednak stawiając na lekkość systemu, opracowaliśmy metody tworzenia zapytań przez łączenie stringów. Generujemy w ten sposób różnego rodzaju żądania, a dzięki generacji na bieżąco nie zajmujemy niepotrzebnie pamięci operacyjnej. Więcej na ten temat można poczytać w sprawozdaniu Serhiego Riznychuka, autora tej części programu, a za razem głównego bac-end'owca.
 >>
@@ -139,35 +139,35 @@ Instalacja Fedory Server oraz niezbędnych narzędzi do zarządzania. Konfigurac
 >> Tak! Dokładnie! Zrobiliśmy to! A tak na prawdę po raz kolejny łączymy się przez ajax'a. Napisaliśmy funkcję, która wysyła nazwę sesji oraz wartość dla niej po czym serwer sobie takową tworzy. Jest również wyciąganie, sprawdzanie, usuwanie sesji. To wszystko po stronie JS'a :sunglasses:. Co nieco więcej pewnie będzie w sprawozdaniu u Aleksandra Sinkowskiego.
 >>
 >**12. Front-end ver. 2.1**
->> Po zabawie z ajax'em otworzyliśmy oczy na nowy świat. Teraz tak na prawdę strona ma dwa szablony główne czyli dwa adresy URL, po których się porusza. Zawartość już wygenerowanych stron zmienia się przy pomocy ajax'a. Działa to na zasadzie odwołania się do ścieżki routing'owej z przekazaniem lub bez przekazania parametrów typu post, a następnie flask renderuje podstronę. Ta jest zwracana w formie tekstu do funkcji z ajax'em, a następnie wklejana do przygotowanego w szablonie głównym miejsca. Przeładowanie jest obudowane animacją, a sama podmiana zawartości kasuje poprzednią dzięki czemu po raz kolejny oszczędzamy na pamięci (tym razem po stronie klienta). 
+>> Po zabawie z ajax'em otworzyliśmy oczy na nowy świat. Teraz tak na prawdę strona ma dwa szablony główne czyli dwa adresy URL, po których się porusza. Zawartość już wygenerowanych stron zmienia się przy pomocy ajax'a. Działa to na zasadzie odwołania się do ścieżki routing'owej z przekazaniem lub bez przekazania parametrów typu post, a następnie flask renderuje podstronę. Ta jest zwracana w formie tekstu do funkcji z ajax'em, a następnie wklejana do przygotowanego w szablonie głównym miejsca. Przeładowanie jest obudowane animacją, a sama podmiana zawartości kasuje poprzednią dzięki czemu po raz kolejny oszczędzamy na pamięci (tym razem po stronie klienta).
 >>
 >**13. Tłumaczenie strony**
 >
 > :x: Gotowe ale niewdrożone
 >> Chcieliśmy uczynić naszą stronę wielojęzyczną, a konkretnie dodać możliwość zmiany na język angielski. Tłumaczenie zostało skończone, niestety zabrakło czasu na implementację do projektu. Nie znaczy to, iż nie zostanie dodane. Projekt choć oddajemy w wersji aktualnie nie do końca dopracowanej, będzie wciąż rozwijany.
->> 
+>>
 >**14. Moduł e-mail**
 >> W zakładce kontaktów widnieje pole do którego można wpisać wiadomość. Pod nim, jeśli nie jesteśmy zalogowani trzeba się podpisać i następnie można wysłać. Jeśli jesteśmy zalogowani, podpis zostanie dodany automatycznie jako imię i nazwisko z konta Google.
->> 
+>>
 >**15. Kolejkowanie procesów**
 >
 > :x: Gotowe ale niewdrożone
 >> Stworzyliśmy system wieloagentowy mający negocjować zasoby serwera do odpowiednich działań. Przykładowo przenoszenie większych plików trwa długo i blokuje serwer, przez co dostęp do chmury jest trudny lub niemożliwy. System kolejkowania ma sobie ustalić na podstawie aktualnie zużytych zasobów, jakie procesy mają pierwszeństwo, a jakie powinny być odłożone na moment najmniejszego obciążenia. Podobnie ja w przypadku tłumaczenia, dostanie to wdrożone z czasem. Więcej informacji u Serhiego.
->> 
+>>
 >**16. System Log'ów**
 >> Dla trzymania kontroli nad działaniami na serwerze, stworzyliśmy system logów. Wyświetla on w konsoli odpowiedni komunikat informując o akcji, problemie itp. Każdy log trafia do pliku poza kontenerem by w razie problemu nie stracić informacji o przebiegu zdarzeń.
->> 
+>>
 >**17. Skrypt instalacji Trashpandy**
 >> By całość działała trzeba przeprowadzić kilka niezbędnych konfiguracji takich jak wskazanie jaki folder ma być widziany w kontenerze docker'a czy gdzie mają trafiać logi. By uprościć ten proces, napisaliśmy skrypt wykonujący niezbędne konfiguracje w pełni automatycznie lub z wprowadzeniem ustawień ręcznie. Druga opcja przydatna jest w momencie gdy chcemy odbiec od domyślnych ścieżek, a nie chcemy wszystkiego po kolei ręcznie konfigurować.
->> 
+>>
 >**18. Narzędzia administratora**
-> 
+>
 >:x: Gotowe ale niewdrożone
 >> Na początku myśleliśmy by stworzyć stronę zarządzania dla admina ale ostatecznie zdecydowaliśmy się na wykorzystanie wyszukiwarki jako swego rodzaju wiersza poleceń. Po wprowadzeniu odpowiedniego ciągu zapytań, nad wyszukiwarką pojawiła by się konsola/terminal wypisujący odpowiedzi, a pasek wyszukiwania posłużyłby do wpisywania komend. Niestety choć back-end'owa strona jest gotowa to nie zdążyliśmy połączyć jej z front-end'em.
 ___
 ## 6. Podsumowanie
 ### :notebook: Strzeszczając:
-Praca nad tym projektem była nie lada wyzwaniem ale również samą przyjemnością i choć czasem napotykaliśmy problemy będącymi na pierwszy rzut oka nie do przejścia to zwykle udawało nam się stworzyć rozwiązanie. 
+Praca nad tym projektem była nie lada wyzwaniem ale również samą przyjemnością i choć czasem napotykaliśmy problemy będącymi na pierwszy rzut oka nie do przejścia to zwykle udawało nam się stworzyć rozwiązanie.
 
 Duża część kodu przez nas napisana nie jest podrobiona, ani kopiowania. Poza niektórymi funkcjami z frameworków całość praktycznie pisaliśmy sami od początku do końca, wzorując się jedynie niektórymi pomysłami i rozwiązaniami. Z czystym sumieniem możemy powiedzieć iż jest to masz system, przy którym każdy miał swój udział i całkowicie spełnił przydzieloną rolę. Dzięki systemowi git, praca była bardzo przyjemna, nie traciliśmy czasu na przerzucanie kodu, po prostu wysyłaliśmy najnowszą wersję i łączyliśmy do jednej najnowszej gałęzi.
 
@@ -176,10 +176,10 @@ Pomysł pracy nad własną chmurą powstał już dużo wcześniej, zanim dowiedz
 ### :notebook: Elementy projektu:
 #### :bookmark: Legenda
 >:white_check_mark: Elementy wykonane i wdrożone
-
-:white_square_button: Elementy wykonane ale niewdrożone
-
-:black_square_button: Elementy na które zabrakło czasu
+>
+>:white_square_button: Elementy wykonane ale niewdrożone
+>
+>:black_square_button: Elementy na które zabrakło czasu
 
 ####  :open_book: Funkcje i założenia:
 :white_check_mark: Własny sprzęt serwerowy
@@ -256,6 +256,8 @@ Pomysł pracy nad własną chmurą powstał już dużo wcześniej, zanim dowiedz
 :white_square_button: Spis numerów błędów dla log'ów
 
 :white_square_button: Konsola administratora wywoływana na stronie po wpisaniu do wyszukiwarki odpowiedniej frazy
+
+:white_square_button: Odseparowano krytyczne logi z możliwością ich wysłania jako wiadomość do admina na e-mail itp.
 
 ####  :open_book: To na co zabrakło czasu:
 :black_square_button: Usuwanie pliku
